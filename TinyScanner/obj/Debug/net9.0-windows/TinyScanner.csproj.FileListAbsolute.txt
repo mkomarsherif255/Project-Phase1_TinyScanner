@@ -1,0 +1,16 @@
+C:\Users\user\source\repos\TinyScanner\TinyScanner\bin\Debug\net9.0-windows\TinyScanner.exe
+C:\Users\user\source\repos\TinyScanner\TinyScanner\bin\Debug\net9.0-windows\TinyScanner.deps.json
+C:\Users\user\source\repos\TinyScanner\TinyScanner\bin\Debug\net9.0-windows\TinyScanner.runtimeconfig.json
+C:\Users\user\source\repos\TinyScanner\TinyScanner\bin\Debug\net9.0-windows\TinyScanner.dll
+C:\Users\user\source\repos\TinyScanner\TinyScanner\bin\Debug\net9.0-windows\TinyScanner.pdb
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.Form1.resources
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.csproj.GenerateResource.cache
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.AssemblyInfo.cs
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.dll
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\refint\TinyScanner.dll
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.pdb
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\TinyScanner.genruntimeconfig.cache
+C:\Users\user\source\repos\TinyScanner\TinyScanner\obj\Debug\net9.0-windows\ref\TinyScanner.dll
